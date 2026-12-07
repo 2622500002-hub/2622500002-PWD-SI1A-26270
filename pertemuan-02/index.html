@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Mahasiswa</title>
+</head>
+<body>
+    <header>
+        <h1>Profil Mahasiswa</h1>
+        <nav>
+            <ul>
+              <li><a href="#home">Beranda</a></li>
+              <li><a href="#about">Tentang</a></li>
+              <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Selamat Datang</h2>
+            <p>Halo, saya Arini Susilawati. Saya sedang mempelajari pemrograman web Dasar.</p>
+            <img src="img/foto-profil.jpg" alt="foto Arini">
+            
+        </section>
+
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <article>
+             <h3>Profil Singkat</h3>
+             <p>Saya Mahasiswa Program Studi Sistem Informasi.</p>
+
+             <h3>Target Belajar</h3>
+              <ol>
+                <li>Memahami struktur HTML5.</li>
+                <li>Menyusun halaman web semantik.</LI>
+                <li>Memvalidasi dokumen HTML.</li>
+              </ol>
+            </article>
+        </section>
+            
+        <section> id="contact">
+            <h2>Kontak</h2>
+
+            <form action="index.html" method="get">   
+                <label for="nama">Nama</label>   <input type="text" id="nama" name="nama" required>    
+                <label for="prodi">Program Studi</label>   
+                <select id="prodi" name="prodi">     
+                    <option value="">-- Pilih Program Studi --</option>     
+                    <option value="SI">Sistem Informasi</option>     
+                    <option value="TI">Teknik Informatika</option>   
+                </select>    
+                <label for="pesan">Pesan</label>   
+                <textarea id="pesan" name="pesan"></textarea>    
+                <button type="submit">Kirim</button> 
+            </form> 
+
+            <p>Kunjungi <a href="https://github.com/2622500002-hub">profil GitHub saya</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2o26 Nama Mahasiswa [2622500002]</p>
+    </footer>
+</body>
+</html>
