@@ -139,7 +139,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $minat = implode(", ", $minatValid); 
  
     // Menyiapkan kueri INSERT. 
-    $sqlInsert = "INSERT INTO tbl_kontak_nim 
+    $sqlInsert = "INSERT INTO tbl_kontak_2622500002 
               (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) 
               VALUES (?, ?, ?, ?, ?, ?, ?, ?)"; 
  
@@ -286,7 +286,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
       <p>Halo, saya <?= tebal($namaMahasiswa); ?>. Saya sedang mempelajari matakuliah <strong><?= 
 bersihkan(NAMA_MATA_KULIAH); ?></strong> pada tahun akademik <?= bersihkan($tahunAkademik); ?>.</p> 
  
-      <img src="img/foto-profil.jpg" alt="Foto profil Nama Mahasiswa" /> 
+      <img src="img/foto-profil.jpg" alt="foto Arini" width="150" /> 
     </section> 
  
     <section id="about"> 
