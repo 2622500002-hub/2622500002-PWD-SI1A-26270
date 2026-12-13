@@ -1,3 +1,4 @@
+<?php
 // Konfigurasi koneksi ke basis data MySQL. 
 $host = "localhost"; 
 $user = "root"; 
