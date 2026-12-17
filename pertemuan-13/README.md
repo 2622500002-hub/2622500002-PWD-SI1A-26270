@@ -99,3 +99,29 @@ yang dipilih dan tampilan diarahkan ke bagian formulir Kontak.]
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## E.4 Pengujian Penerimaan dan Validasi Primary Key melalui GET 
+ 
+**Hasil pengujian:** 
+ 
+| Parameter ID | Kondisi yang Diuji       | Hasil Aktual             | 
+| ------------ | ------------------------ | ------------------------ | 
+| `9`          | Bilangan bulat positif   | [Lolos validasi/Ditolak] | 
+| `abc`        | Bukan bilangan bulat     | [Ditolak/Diterima]       | 
+| `0`          | Di bawah batas minimal 1 | [Ditolak/Diterima]       | 
+ 
+**Contoh URL yang diuji:** 
+ - ID valid: `index.php?id=9#contact` 
+ - ID tidak valid: `index.php?id=abc#contact` 
+ - ID tidak valid: `index.php?id=0#contact` 
+ 
+**Catatan hasil pengujian:** 
+ 
+[Tuliskan hasil aktual. Jelaskan apakah ID valid tidak menghasilkan pesan kesalahan validasi dan 
+apakah nilai `abc` serta `0` menghasilkan pesan `ID data tidak valid.`.] 
+ 
+**Status pengujian:** [Berhasil] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
