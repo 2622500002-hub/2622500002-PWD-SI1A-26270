@@ -260,3 +260,36 @@ elemen.]
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## G.4 Pengujian Prefill Radio, Checkbox, dan Select 
+ 
+**Data pilihan pada record yang diuji:** 
+ - ID record: [Isi ID record] 
+ - Jenis pesan: [Pertanyaan/Saran] 
+ - Minat: [Isi pilihan minat] 
+ - Program studi: [Sistem Informasi/Teknik Informatika] 
+ 
+**Hasil pemeriksaan formulir edit:** 
+ 
+| Elemen               | Data pada record        | Hasil tampilan        | 
+| -------------------- | ----------------------- | --------------------- | 
+| Radio jenis pesan    | [Nilai record]          | [ Sesuai/Tidak sesuai] | 
+| Checkbox HTML        | [Dipilih/Tidak dipilih] | [Sesuai/Tidak sesuai] | 
+| Checkbox CSS         | [Dipilih/Tidak dipilih] | [Sesuai/Tidak sesuai] | 
+| Select program studi | [Nilai record]          | [Sesuai/Tidak sesuai] | 
+ 
+**Pemeriksaan formulir tambah:** 
+ - Radio jenis pesan: [Sesuai] 
+ - Checkbox minat: [Sesuai] 
+ - Select program studi: [Sesuai] 
+ 
+**Catatan hasil pengujian:** 
+ 
+[Tuliskan hasil aktual. Jelaskan apakah pilihan yang ditampilkan pada formulir edit sesuai dengan 
+data record dan apakah mekanisme old input pada formulir tambah tetap berfungsi.] 
+ 
+**Status pengujian:** [Berhasil/Belum berhasil] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
