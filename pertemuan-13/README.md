@@ -288,8 +288,39 @@ elemen.]
 [Tuliskan hasil aktual. Jelaskan apakah pilihan yang ditampilkan pada formulir edit sesuai dengan 
 data record dan apakah mekanisme old input pada formulir tambah tetap berfungsi.] 
  
-**Status pengujian:** [Berhasil/Belum berhasil] 
+**Status pengujian:** [Berhasil] 
  
 **Catatan kendala:** 
  
+["Tidak ada".] 
+
+## G.5 Pengujian Mode Formulir Tambah dan Edit
+
+### 1. Mode Tambah 
+
+- Tombol Kirim: [Ditampilkan] 
+- Tombol Batal: [Ditampilkan] 
+- Validasi JavaScript: [Berfungsi] 
+### 2. Mode Edit 
+
+- Data awal formulir: [Sesuai] 
+- Tombol Kirim: [Ditampilkan] 
+- Tombol Batal: [Ditampilkan] 
+- Keterangan penyimpanan perubahan P14: [Ditampilkan] 
+- Pengiriman formulir edit: [Dicegah] 
+
+**Catatan hasil pengujian:** 
+
+[Tuliskan hasil aktual pemeriksaan mode tambah dan mode edit. Pastikan formulir tambah tetap 
+berfungsi dan formulir edit hanya digunakan untuk menampilkan data awal.] 
+
+**Batas implementasi P13:** 
+
+Formulir edit belum memiliki mekanisme penyimpanan perubahan. Operasi UPDATE akan dikembangkan 
+pada P14. 
+
+**Status pengujian:** [Berhasil] 
+
+**Catatan kendala:** 
+
 ["Tidak ada".] 
