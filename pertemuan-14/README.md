@@ -275,3 +275,38 @@ formulir.]
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## E.3 Validasi Primary Key 
+
+ - Berkas: `index.php` 
+ - Variabel masukan: `$idInput` 
+ - Variabel hasil validasi: `$idUpdate` 
+ - Sumber nilai: `$_POST["id"]` 
+ - Fungsi validasi: `FILTER_VALIDATE_INT` 
+ - Batas minimum: `1` - Penanganan primary key tidak valid: Session, redirect, dan `exit`. 
+ 
+**Hasil pemeriksaan aktual:** 
+ 
+[Tuliskan hasil pemeriksaan kode dan posisi validasi primary key.] 
+ 
+**Status:** [Selesai] 
+
+## E.4 Pemeriksaan Penanganan Permintaan Tidak Valid 
+ 
+**Hasil pemeriksaan kode:** 
+ - Aksi formulir tidak valid: [Ditangani/Belum ditangani] 
+ - Primary key tidak valid: [Ditangani/Belum ditangani] 
+ - Pesan kesalahan disimpan melalui session: [Ya/Tidak] 
+ - Redirect dilakukan: [Ya/Tidak] 
+ - Pemrosesan dihentikan menggunakan `exit`: [Ya/Tidak] 
+ - Urutan pemeriksaan: [Sesuai/Belum sesuai] 
+ 
+**Catatan hasil pemeriksaan:** 
+ 
+[Tuliskan hasil pemeriksaan aktual terhadap struktur blok POST.] 
+ 
+**Status:** [Selesai] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
