@@ -479,3 +479,26 @@ pesan, minat, program studi, dan pesan.
 [Tuliskan hasil pemeriksaan struktur eksekusi dan penanganan hasil UPDATE.] 
  
 **Status:** [Selesai] 
+
+## G.6 Penanganan Hasil dan Kegagalan UPDATE
+
+**Hasil pemeriksaan kode:** 
+- UPDATE dilakukan pada bagian K setelah alur PRG Record tidak ditemukan atau tidak dapat diperiksa: [Ditangani] 
+- Kueri UPDATE gagal disiapkan: [Ditangani] 
+- Eksekusi UPDATE gagal: [Ditangani] 
+- Eksekusi UPDATE berhasil: [Ditangani] 
+- Nilai masukan dipertahankan ketika gagal: [Ya] 
+- Statement ditutup: [Ya] 
+- Kode CREATE P13 tetap dipertahankan: [Ya] 
+
+**Catatan hasil pemeriksaan:** 
+
+[Tuliskan hasil pemeriksaan aktual struktur cabang UPDATE dan CREATE.] 
+
+**Status:** 
+
+[Selesai] 
+
+**Catatan kendala:** 
+
+["Tidak ada".] 
