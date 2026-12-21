@@ -331,3 +331,20 @@ formulir.]
  
 ["Tidak ada".] 
 
+## F.2 Normalisasi Data Masukan 
+
+ - Normalisasi teks: `trim()` 
+ - Pembatasan checkbox: `in_array()` dengan nilai `HTML` dan `CSS` 
+ - Penghapusan duplikasi: `array_unique()` 
+ - Penyusunan ulang indeks: `array_values()` 
+ 
+**Hasil pemeriksaan aktual:** 
+ 
+[Tuliskan hasil pemeriksaan kode normalisasi data.] 
+ 
+**Status:** [Selesai] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
+
