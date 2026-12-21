@@ -294,12 +294,13 @@ formulir.]
 ## E.4 Pemeriksaan Penanganan Permintaan Tidak Valid 
  
 **Hasil pemeriksaan kode:** 
- - Aksi formulir tidak valid: [Ditangani/Belum ditangani] 
- - Primary key tidak valid: [Ditangani/Belum ditangani] 
- - Pesan kesalahan disimpan melalui session: [Ya/Tidak] 
- - Redirect dilakukan: [Ya/Tidak] 
- - Pemrosesan dihentikan menggunakan `exit`: [Ya/Tidak] 
- - Urutan pemeriksaan: [Sesuai/Belum sesuai] 
+
+ - Aksi formulir tidak valid: [Ditangani] 
+ - Primary key tidak valid: [Ditangani] 
+ - Pesan kesalahan disimpan melalui session: [Ya] 
+ - Redirect dilakukan: [Ya] 
+ - Pemrosesan dihentikan menggunakan `exit`: [Ya] 
+ - Urutan pemeriksaan: [Sesuai] 
  
 **Catatan hasil pemeriksaan:** 
  
@@ -310,3 +311,23 @@ formulir.]
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## F.1 Pengambilan Data Masukan Formulir 
+ - Berkas: `index.php` 
+ - Sumber data: `$_POST` 
+ - Data teks: nama, email, semester, tanggal, jenis pesan, program studi, dan pesan. 
+ - Data checkbox: `minat` 
+ - Pemeriksaan tipe data: `is_string()` dan `is_array()` 
+ - Pembatasan pilihan checkbox: `HTML` dan `CSS` 
+ - Penghapusan pilihan ganda: `array_unique()` 
+ 
+**Hasil pemeriksaan aktual:** 
+ 
+[Tuliskan hasil pemeriksaan kode pengambilan data formulir.] 
+ 
+**Status:** [Selesai] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
+
