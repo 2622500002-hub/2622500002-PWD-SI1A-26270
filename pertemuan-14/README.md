@@ -369,3 +369,19 @@ pesan, minat, program studi, dan pesan.
  
 ["Tidak ada".] 
 
+## F.4 Penyusunan Nilai Masukan 
+
+ - Nama larik: `$oldInput` 
+ - Jumlah elemen: 8 
+ - Data yang disimpan: nama, email, semester, tanggal, jenis pesan, minat, program studi, dan pesan. 
+ 
+**Hasil pemeriksaan aktual:** 
+ 
+[Tuliskan hasil pemeriksaan kelengkapan elemen larik `$oldInput`.] 
+ 
+**Status:** [Selesai] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
+
