@@ -95,4 +95,29 @@ formulir tambah.]
 **Catatan kendala:** 
  
 [Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+ ## B.3 Pemeriksaan Basis Data dan Tabel Kontak 
+
+ - Nama basis data: `db_pwd_2622500002` 
+ - Nama tabel: `tbl_kontak_2622500002` 
+ - Atribut primary key: `id` 
+ - Tipe data `id`: `INT` 
+ - `AUTO_INCREMENT`: [Ya/Tidak] 
+ - Jumlah record saat pemeriksaan: [Isi jumlah aktual] 
+ - Record yang tersedia untuk pengujian: [Isi ID aktual] 
  
+**Hasil pemeriksaan:** 
+ - Basis data tersedia: [Ya] 
+ - Tabel kontak tersedia: [Ya] 
+ - Struktur atribut sesuai: [Ya] 
+ - Primary key dan `AUTO_INCREMENT` sesuai: [Ya] 
+ - Record kontak tersedia : [Ya] 
+ 
+**Catatan hasil pemeriksaan:** 
+ 
+[Tuliskan hasil pemeriksaan aktual basis data, struktur tabel, dan record yang tersedia.] 
+ 
+**Status pemeriksaan:** [Berhasil] 
+ 
+**Catatan kendala:** 
+
