@@ -155,3 +155,22 @@ tabel tidak termasuk dalam pembahasan P15.
 - Pesan: Keberhasilan dan kesalahan melalui session. 
 - Penampilan pesan: Menggunakan mekanisme flash message P14. 
 - Pengujian fungsional: Dilakukan pada tahap G.
+
+### G. Menambahkan Formulir DELETE
+ 
+- Berkas: `index.php` dan `style.css`. 
+- Formulir: POST dengan nilai `aksi` dan `id`. 
+- Konfirmasi: JavaScript `confirm()`. 
+- Tampilan: Tombol Edit dan Delete pada setiap record. 
+- Pengujian pembatalan penghapusan: Berhasil. 
+- Pengujian penghapusan dan pesan flash: Berhasil. 
+- Pemeriksaan data setela
+
+### H. Persiapan UAS 
+
+- Ruang lingkup: Pengembangan aplikasi CRUD satu tabel. 
+- Materi: HTML, CSS, PHP, MySQLi, validasi, session, PRG, dan Git/GitHub. 
+- Durasi UAS: 100 menit. 
+- Lingkungan pengerjaan: Laragon dan localhost. 
+- Pengumpulan: Repositori GitHub dan LMS. 
+- Status: Persiapan teknis dan materi telah diperiksa. 
