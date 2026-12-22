@@ -122,3 +122,28 @@ tabel tidak termasuk dalam pembahasan P15.
 - Tujuan penghapusan: Satu record pada tabel `tbl_kontak_2622500002`. 
 - Perubahan kode: Belum dilakukan pada tahap ini. 
 - Status: Alur operasi DELETE telah dipahami. 
+
+### D.1 Menambahkan Aksi DELETE 
+ - Berkas: `index.php` 
+ - Lokasi: Pemeriksaan daftar aksi formulir POST. 
+ - Aksi yang diizinkan: `tambah`, `update`, dan `hapus`. 
+ - Status: Selesai. 
+
+ ### D.2 Validasi Primary Key DELETE 
+ - Berkas: `index.php` 
+ - Variabel: `$idInput` dan `$idHapus`. 
+ - Validasi: `FILTER_VALIDATE_INT` dengan minimum `1`. 
+ - Status: Kode validasi telah ditambahkan. 
+ - Pengujian fungsional: Dilakukan pada tahap G. 
+
+ ### E. Menjalankan Operasi DELETE 
+
+- Berkas: `index.php` 
+- Kueri: `DELETE FROM tbl_kontak_nim WHERE id = ?`. 
+- Pemrosesan: MySQLi Prepared Statement. 
+- Parameter: `$idHapus` dengan tipe integer. 
+- Pemeriksaan hasil: `mysqli_stmt_affected_rows()`. 
+- Penanganan hasil: Pesan keberhasilan atau kesalahan melalui session. 
+- Penutupan statement: `mysqli_stmt_close()`. 
+- Pengujian fungsional: Dilakukan pada tahap G. 
+- Status: Kode DELETE telah ditambahkan. 
