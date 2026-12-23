@@ -27,14 +27,22 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     ? $_POST["aksi"]
     : "";
 
- // P15: menambahkan aksi hapus 
-if (!in_array($aksiForm, ["tambah", "update", "hapus"], true)) { 
+  // P14: Memvalidasi aksi formulir.
+  if (!in_array($aksiForm, ["tambah", "update", "hapus"], true)) {
   $_SESSION["form_errors"] = ["Aksi formulir tidak valid. Tidak ada perubahan data yang dilakukan."];
   $_SESSION["blokir_form"] = true;
   header("Location: index.php#contact");
   exit;
 }
 
+// P15: menambahkan aksi hapus 
+if (!in_array($aksiForm, ["tambah", "update", "hapus"], true)) { 
+  $_SESSION["form_errors"] = ["Aksi formulir tidak valid. Tidak ada perubahan data yang dilakukan."];
+  $_SESSION["blokir_form"] = true;
+    header("Location: index.php#contact");
+    exit;
+  }
+ 
 // P15: Memvalidasi primary key sebelum proses DELETE. 
 if ($aksiForm === "hapus") { 
   $idInput = is_string($_POST["id"] ?? null) ? trim($_POST["id"]) : ""; 
@@ -42,10 +50,9 @@ if ($aksiForm === "hapus") {
  
   if ($idHapus === false) { 
     $_SESSION["form_errors"] = ["ID data tidak valid. Penghapusan tidak dapat dilakukan."]; 
- unset($_SESSION["status_validasi"], $_SESSION["old_input"]); 
+     unset($_SESSION["status_validasi"], $_SESSION["old_input"]); 
   } else { 
-    // Proses DELETE ditambahkan pada bagian E.
-    $sqlDelete = "DELETE FROM tbl_kontak_2622500002 WHERE id = ?"; 
+    $sqlDelete = "DELETE FROM tbl_kontak_2622500023 WHERE id = ?"; 
 $stmtDelete = mysqli_prepare($koneksi, $sqlDelete); 
  
 if (!$stmtDelete) { 
@@ -54,8 +61,8 @@ if (!$stmtDelete) {
 } else { 
   mysqli_stmt_bind_param($stmtDelete, "i", $idHapus); 
  
-if (mysqli_stmt_execute($stmtDelete)) { 
-if (mysqli_stmt_affected_rows($stmtDelete) === 1) { 
+  if (mysqli_stmt_execute($stmtDelete)) { 
+  if (mysqli_stmt_affected_rows($stmtDelete) === 1) { 
 $_SESSION["status_validasi"] = "Data berhasil dihapus."; 
 unset($_SESSION["form_errors"], $_SESSION["old_input"]); 
 } else { 
@@ -66,12 +73,13 @@ unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
 $_SESSION["form_errors"] = ["Penghapusan data gagal dijalankan."]; 
 unset($_SESSION["status_validasi"], $_SESSION["old_input"]); 
 } 
-mysqli_stmt_close($stmtDelete);  
+mysqli_stmt_close($stmtDelete); 
+} 
 } 
  
   header("Location: index.php#contact"); 
   exit; 
-} 
+}
 
   // P14: Memvalidasi ID untuk proses UPDATE.
   $idUpdate = null;
@@ -207,7 +215,7 @@ $minatValid = array_values(array_unique($minatValid));
       } elseif ($aksiForm === "update") {
 
   // Memeriksa apakah data dengan ID tersebut tersedia.
-  $sqlCek = "SELECT id FROM tbl_kontak_2622500002 WHERE id = ?";
+  $sqlCek = "SELECT id FROM tbl_kontak_2622500023 WHERE id = ?";
   $stmtCek = mysqli_prepare($koneksi, $sqlCek);
   $recordAda = false;
 
@@ -285,7 +293,7 @@ $minatValid = array_values(array_unique($minatValid));
 
         // Menyiapkan kueri INSERT.
       $minat = implode(", ", $minatValid);
-      $sqlInsert = "INSERT INTO tbl_kontak_2622500002
+      $sqlInsert = "INSERT INTO tbl_kontak_2622500023
         (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
         VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
@@ -366,7 +374,7 @@ unset($_SESSION["blokir_form"]);
 // P6: PHP dasar dan pemrograman sisi peladen 
 // Bagian 1: Variabel dan konstanta 
 $nim = "2622500002"; 
-$namaMahasiswa = "Arni Susilawti"; 
+$namaMahasiswa = "Arini Susilawati"; 
 $programStudi = "SI"; 
 $tahunAkademik = "2026/2027"; 
 $semester = 1; 
@@ -514,7 +522,7 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
         <h2>Selamat Datang</h2>
         <p>Halo, saya <?= tebal($namaMahasiswa); ?>. Saya sedang mempelajari matakuliah <strong><?= bersihkan(NAMA_MATA_KULIAH); ?></strong> pada tahun akademik <?= bersihkan($tahunAkademik); ?>.</p>
 
-        <img src="img/foto-profil.jpg" alt="foto Arini" width="150"/>      
+        <img src="img/foto-mahasiswa.jpeg" width="100" height="140" alt="Foto profil Puteri Diana"/>      
       </section>
 
       <section id="about">
@@ -745,9 +753,11 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
         <article id="hasilKontak" class="submission-result" aria-live="polite"> 
   <h3>Data Kontak dari Basis Data</h3> 
   <?php if (count($dataKontak) > 0): ?>
+  <!-- Perulangan foreach untuk menampilkan data kontak. -->
   <?php foreach ($dataKontak as $data): ?> 
     <section> 
-       <!-- P13/P15--> 
+      
+    <!-- P13/P15--> 
     <div class="aksi-data"> 
       <a class="btn-edit" href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a> 
  
@@ -758,8 +768,7 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
         <button class="btn-delete" type="submit">Delete</button> 
       </form> 
     </div> 
-    
-      <!-- Data kontak ditampilkan di sini. --> 
+    <!-- Data kontak ditampilkan di sini. --> 
       <p><strong>ID:</strong> <?= bersihkan($data["id"]); ?></p> 
       <p><strong>Nama:</strong> <?= bersihkan($data["nama"]); ?></p> 
       <p><strong>Email:</strong> <?= bersihkan($data["email"]); ?></p> 
