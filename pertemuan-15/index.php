@@ -215,7 +215,7 @@ $minatValid = array_values(array_unique($minatValid));
       } elseif ($aksiForm === "update") {
 
   // Memeriksa apakah data dengan ID tersebut tersedia.
-  $sqlCek = "SELECT id FROM tbl_kontak_2622500023 WHERE id = ?";
+  $sqlCek = "SELECT id FROM tbl_kontak_2622500002 WHERE id = ?";
   $stmtCek = mysqli_prepare($koneksi, $sqlCek);
   $recordAda = false;
 
@@ -293,7 +293,7 @@ $minatValid = array_values(array_unique($minatValid));
 
         // Menyiapkan kueri INSERT.
       $minat = implode(", ", $minatValid);
-      $sqlInsert = "INSERT INTO tbl_kontak_2622500023
+      $sqlInsert = "INSERT INTO tbl_kontak_2622500002
         (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
         VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
@@ -522,7 +522,7 @@ $minatForm = ($recordDitemukan && !$hasOldInput)
         <h2>Selamat Datang</h2>
         <p>Halo, saya <?= tebal($namaMahasiswa); ?>. Saya sedang mempelajari matakuliah <strong><?= bersihkan(NAMA_MATA_KULIAH); ?></strong> pada tahun akademik <?= bersihkan($tahunAkademik); ?>.</p>
 
-        <img src="img/foto-mahasiswa.jpeg" width="100" height="140" alt="Foto profil Puteri Diana"/>      
+        <img src="img/foto-profil.jpg" alt="foto Arini" width="150"/>      
       </section>
 
       <section id="about">
